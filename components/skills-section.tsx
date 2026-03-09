@@ -7,11 +7,12 @@ const skillCategories = [
   {
     title: "Languages",
     skills: [
-      { name: "Python", icon: "🐍", level: 90 },
-      { name: "JavaScript", icon: "⚡", level: 85 },
-      { name: "TypeScript", icon: "📘", level: 75 },
-      { name: "HTML5", icon: "🌐", level: 95 },
-      { name: "CSS3", icon: "🎨", level: 90 },
+      { name: "Python", icon: "<ion-icon name="logo-python"></ion-icon>
+", level: 90 },
+      { name: "JavaScript", icon: "<ion-icon name="logo-javascript"></ion-icon>", level: 85 },
+      { name: "TypeScript", icon: "<i class="fa-brands fa-typescript"></i>", level: 75 },
+      { name: "HTML5", icon: "<ion-icon name="logo-html5"></ion-icon>", level: 95 },
+      { name: "CSS3", icon: "<i class="fa-brands fa-css"></i>", level: 90 },
     ],
   },
   {
